@@ -1,13 +1,100 @@
 {
  "v": 1,
  "kunde": {
-  "version": "0.8.7",
-  "groesse": 1322240,
-  "sha256": "7e22515155621c2a1c25254aad728494c71abd5fa46bee9daf1c263da959f828",
-  "bin": "firmware/0.8.7/voxling.bin",
-  "schein": "firmware/0.8.7/voxling.bin.schein",
-  "datum": "2026-11-25",
+  "version": "0.9.4",
+  "groesse": 1373744,
+  "sha256": "d9680fc663dc4a425e6afe48bb7dd505ce81b337c829427ef48f8f7736b6c2bf",
+  "bin": "firmware/0.9.4/voxling.bin",
+  "schein": "firmware/0.9.4/voxling.bin.schein",
+  "datum": "2026-12-01",
   "aenderungen": [
+   {
+    "version": "0.9.4",
+    "de": [
+     "Die Akkuanzeige springt nicht mehr vereinzelt auf einen falschen Stand.",
+     "Bei leerem Akku zeigt der Voxling den Hinweis, bevor er sich ausschaltet."
+    ],
+    "en": [
+     "The battery level no longer jumps to a wrong value now and then.",
+     "When the battery is empty, the Voxling shows the notice before it switches off."
+    ]
+   },
+   {
+    "version": "0.9.3",
+    "de": [
+     "Beim Ausschalten verabschiedet sich der Voxling mit einer Animation."
+    ],
+    "en": [
+     "The Voxling says goodbye with an animation when you switch it off."
+    ]
+   },
+   {
+    "version": "0.9.2",
+    "de": [
+     "Touch-Bedienung weiter verbessert."
+    ],
+    "en": [
+     "Touch input further improved."
+    ]
+   },
+   {
+    "version": "0.9.1",
+    "de": [
+     "Der Akku hält länger, wenn die App im Hintergrund verbunden bleibt.",
+     "Das Ei bekommt Risse, je näher das Schlüpfen kommt.",
+     "Neues 3D-Ei, und jeder Charakter hat sein eigenes Ei.",
+     "Touch-Bedienung überarbeitet.",
+     "Die Trageart Uhr ist vorerst abgeschaltet."
+    ],
+    "en": [
+     "The battery lasts longer while the app stays connected in the background.",
+     "The egg cracks as hatching gets closer.",
+     "New 3D egg, and every character has its own egg.",
+     "Touch input reworked.",
+     "The watch wearing style is switched off for now."
+    ]
+   },
+   {
+    "version": "0.9.0",
+    "de": [
+     "Die App zeigt, ob dein Voxling ein Original ist.",
+     "Mit mehreren Voxlingen schickst du Voxels von einem zum anderen.",
+     "Neuer Voxling: Pets und Voxels ziehen mit um, auch aus der Sicherung, wenn der alte kaputt ist.",
+     "Beim Kauf von Voxels fragt die App, für welchen Voxling sie sind."
+    ],
+    "en": [
+     "The app shows whether your Voxling is an original.",
+     "With several Voxlings you can send Voxels from one to another.",
+     "New Voxling: pets and Voxels move with you, even from a backup if the old one is broken.",
+     "When you buy Voxels, the app asks which Voxling they are for."
+    ]
+   },
+   {
+    "version": "0.8.9",
+    "de": [
+     "Ein kurzer Druck auf PWR legt den Voxling schlafen, ein weiterer weckt ihn wieder.",
+     "Neue Voxlinge zeigen ihr Pet als Pixelbild. 3D gibt es weiter in den Einstellungen unter Grafik.",
+     "Käufe über Google Play kommen auf dem Voxling an.",
+     "Hängt der Bewegungssensor, startet der Voxling ihn von selbst neu."
+    ],
+    "en": [
+     "A short press on PWR puts your Voxling to sleep, another one wakes it up.",
+     "New Voxlings show their pet as pixel art. 3D is still available under Graphics in the settings.",
+     "Purchases from Google Play now reach your Voxling.",
+     "If the motion sensor gets stuck, your Voxling restarts it on its own."
+    ]
+   },
+   {
+    "version": "0.8.8",
+    "de": [
+     "Kleine Fehler behoben.",
+     "Der Voxling bleibt auch nach Wochen ohne Neustart zuverlässig."
+    ],
+    "en": [
+     "Small fixes.",
+     "Your Voxling stays reliable even after weeks without a restart."
+    ]
+   },
    {
     "version": "0.8.7",
     "de": [
@@ -19,71 +106,6 @@
      "Touch calibration is more precise: nine crosses instead of five, and a missed cross is simply tapped again.",
      "Afterwards you can try right away whether it fits.",
      "Settings have larger rows and a bar at the bottom for paging. Buttons at the bottom edge respond better."
-    ]
-   },
-   {
-    "version": "0.8.6",
-    "de": [
-     "Der Voxling startet schneller.",
-     "Die Startanimation läuft flüssig durch."
-    ],
-    "en": [
-     "Your Voxling starts faster.",
-     "The start animation runs smoothly."
-    ]
-   },
-   {
-    "version": "0.8.5",
-    "de": [
-     "Neue Firmware kommt jetzt direkt über die App, ohne App-Update."
-    ],
-    "en": [
-     "New firmware now arrives directly through the app, without an app update."
-    ]
-   },
-   {
-    "version": "0.8.4",
-    "de": [
-     "Updates werden geprüft, bevor der Voxling sie annimmt."
-    ],
-    "en": [
-     "Updates are verified before your Voxling accepts them."
-    ]
-   },
-   {
-    "version": "0.8.3",
-    "de": [
-     "Die App zeigt Werte und Voxels von selbst aktuell an."
-    ],
-    "en": [
-     "The app keeps values and Voxels up to date by itself."
-    ]
-   },
-   {
-    "version": "0.8.2",
-    "de": [
-     "Dein Pet sagt, warum es gerade nicht spielen mag."
-    ],
-    "en": [
-     "Your pet tells you why it does not feel like playing."
-    ]
-   },
-   {
-    "version": "0.8.1",
-    "de": [
-     "Feinere Pixel: Dein Pet sieht runder und glatter aus."
-    ],
-    "en": [
-     "Finer pixels: your pet looks rounder and smoother."
-    ]
-   },
-   {
-    "version": "0.8.0",
-    "de": [
-     "Neue Gefühle: Dein Pet jubelt, weint, staunt und verliebt sich."
-    ],
-    "en": [
-     "New feelings: your pet cheers, cries, marvels and falls in love."
     ]
    }
   ]
