@@ -1,13 +1,37 @@
 {
  "v": 1,
  "kunde": {
-  "version": "0.9.4",
-  "groesse": 1373744,
-  "sha256": "d9680fc663dc4a425e6afe48bb7dd505ce81b337c829427ef48f8f7736b6c2bf",
-  "bin": "firmware/0.9.4/voxling.bin",
-  "schein": "firmware/0.9.4/voxling.bin.schein",
-  "datum": "2026-12-01",
+  "version": "0.9.6",
+  "groesse": 1373568,
+  "sha256": "a8904ec9fd229e2ced28964465a78987605a4332c6b70f7eebb2d83b2bcc529d",
+  "bin": "firmware/0.9.6/voxling.bin",
+  "schein": "firmware/0.9.6/voxling.bin.schein",
+  "datum": "2026-12-05",
   "aenderungen": [
+   {
+    "version": "0.9.6",
+    "de": [
+     "Wenn dein Pet schlüpft oder wächst, siehst du jetzt zuerst die Verwandlung und dann die neue Gestalt.",
+     "Dein Pet wächst erst, wenn du gerade bei ihm bist, damit du den Moment nicht verpasst.",
+     "Nach dem Koppeln geht der Voxling von selbst zurück zu deinem Pet."
+    ],
+    "en": [
+     "When your pet hatches or grows, you now see the change first and then its new look.",
+     "Your pet only grows while you are with it, so you don't miss the moment.",
+     "After pairing, the Voxling goes back to your pet on its own."
+    ]
+   },
+   {
+    "version": "0.9.5",
+    "de": [
+     "Dein Pet sagt nicht mehr ohne Grund „Mir ist warm“.",
+     "Verliebte Augen sind jetzt richtige Herzen."
+    ],
+    "en": [
+     "Your pet no longer says it is too warm for no reason.",
+     "Eyes in love are proper hearts now."
+    ]
+   },
    {
     "version": "0.9.4",
     "de": [
@@ -82,30 +106,6 @@
      "New Voxlings show their pet as pixel art. 3D is still available under Graphics in the settings.",
      "Purchases from Google Play now reach your Voxling.",
      "If the motion sensor gets stuck, your Voxling restarts it on its own."
-    ]
-   },
-   {
-    "version": "0.8.8",
-    "de": [
-     "Kleine Fehler behoben.",
-     "Der Voxling bleibt auch nach Wochen ohne Neustart zuverlässig."
-    ],
-    "en": [
-     "Small fixes.",
-     "Your Voxling stays reliable even after weeks without a restart."
-    ]
-   },
-   {
-    "version": "0.8.7",
-    "de": [
-     "Touch abgleichen ist genauer: neun Kreuze statt fünf, und ein verfehltes Kreuz tippst du einfach noch einmal.",
-     "Danach kannst du gleich ausprobieren, ob es passt.",
-     "Die Einstellungen haben größere Zeilen und unten eine Leiste zum Blättern. Knöpfe am unteren Rand reagieren besser."
-    ],
-    "en": [
-     "Touch calibration is more precise: nine crosses instead of five, and a missed cross is simply tapped again.",
-     "Afterwards you can try right away whether it fits.",
-     "Settings have larger rows and a bar at the bottom for paging. Buttons at the bottom edge respond better."
     ]
    }
   ]
