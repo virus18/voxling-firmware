@@ -1,13 +1,22 @@
 {
  "v": 1,
  "kunde": {
-  "version": "0.9.6",
-  "groesse": 1373568,
-  "sha256": "a8904ec9fd229e2ced28964465a78987605a4332c6b70f7eebb2d83b2bcc529d",
-  "bin": "firmware/0.9.6/voxling.bin",
-  "schein": "firmware/0.9.6/voxling.bin.schein",
-  "datum": "2026-12-05",
+  "version": "0.9.7",
+  "groesse": 1373552,
+  "sha256": "7276d51888697c88201b0c4295ee9e36204df9eff7379733bafbf06bd90e54a0",
+  "bin": "firmware/0.9.7/voxling.bin",
+  "schein": "firmware/0.9.7/voxling.bin.schein",
+  "datum": "2026-12-07",
   "aenderungen": [
+   {
+    "version": "0.9.7",
+    "de": [
+     "Ein neuer Voxling spricht ab Werk Deutsch. Hast du Englisch gewählt, bleibt es dabei."
+    ],
+    "en": [
+     "A new Voxling now starts in German. If you chose English, it stays English."
+    ]
+   },
    {
     "version": "0.9.6",
     "de": [
@@ -91,21 +100,6 @@
      "With several Voxlings you can send Voxels from one to another.",
      "New Voxling: pets and Voxels move with you, even from a backup if the old one is broken.",
      "When you buy Voxels, the app asks which Voxling they are for."
-    ]
-   },
-   {
-    "version": "0.8.9",
-    "de": [
-     "Ein kurzer Druck auf PWR legt den Voxling schlafen, ein weiterer weckt ihn wieder.",
-     "Neue Voxlinge zeigen ihr Pet als Pixelbild. 3D gibt es weiter in den Einstellungen unter Grafik.",
-     "Käufe über Google Play kommen auf dem Voxling an.",
-     "Hängt der Bewegungssensor, startet der Voxling ihn von selbst neu."
-    ],
-    "en": [
-     "A short press on PWR puts your Voxling to sleep, another one wakes it up.",
-     "New Voxlings show their pet as pixel art. 3D is still available under Graphics in the settings.",
-     "Purchases from Google Play now reach your Voxling.",
-     "If the motion sensor gets stuck, your Voxling restarts it on its own."
     ]
    }
   ]
