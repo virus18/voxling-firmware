@@ -1,13 +1,22 @@
 {
  "v": 1,
  "kunde": {
-  "version": "0.9.7",
-  "groesse": 1373552,
-  "sha256": "7276d51888697c88201b0c4295ee9e36204df9eff7379733bafbf06bd90e54a0",
-  "bin": "firmware/0.9.7/voxling.bin",
-  "schein": "firmware/0.9.7/voxling.bin.schein",
+  "version": "0.9.8",
+  "groesse": 1373776,
+  "sha256": "9d68666f3e3cdaefaaefe8bc550e912473b4b9165b604fbf8d7bd42f578a57b2",
+  "bin": "firmware/0.9.8/voxling.bin",
+  "schein": "firmware/0.9.8/voxling.bin.schein",
   "datum": "2026-12-07",
   "aenderungen": [
+   {
+    "version": "0.9.8",
+    "de": [
+     "Der Akku hält länger: Im Schlaf lässt dein Voxling Bluetooth jetzt aus. Zum Verbinden einfach hochnehmen."
+    ],
+    "en": [
+     "The battery lasts longer: your Voxling now keeps Bluetooth off while it sleeps. Just pick it up to connect."
+    ]
+   },
    {
     "version": "0.9.7",
     "de": [
@@ -85,21 +94,6 @@
      "New 3D egg, and every character has its own egg.",
      "Touch input reworked.",
      "The watch wearing style is switched off for now."
-    ]
-   },
-   {
-    "version": "0.9.0",
-    "de": [
-     "Die App zeigt, ob dein Voxling ein Original ist.",
-     "Mit mehreren Voxlingen schickst du Voxels von einem zum anderen.",
-     "Neuer Voxling: Pets und Voxels ziehen mit um, auch aus der Sicherung, wenn der alte kaputt ist.",
-     "Beim Kauf von Voxels fragt die App, für welchen Voxling sie sind."
-    ],
-    "en": [
-     "The app shows whether your Voxling is an original.",
-     "With several Voxlings you can send Voxels from one to another.",
-     "New Voxling: pets and Voxels move with you, even from a backup if the old one is broken.",
-     "When you buy Voxels, the app asks which Voxling they are for."
     ]
    }
   ]
