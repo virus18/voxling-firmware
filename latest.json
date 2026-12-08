@@ -1,13 +1,40 @@
 {
  "v": 1,
  "kunde": {
-  "version": "0.9.10",
+  "version": "0.9.13",
   "groesse": 1437632,
-  "sha256": "f5d98f6f260dc0d3db467645ad32de813987ddd50f0e987a4f299b18909e7a16",
-  "bin": "firmware/0.9.10/voxling.bin",
-  "schein": "firmware/0.9.10/voxling.bin.schein",
+  "sha256": "f7e1f5ca80d8a8152274d71ced7246447985b4f8d23ecd435bca5d488e7d2b96",
+  "bin": "firmware/0.9.13/voxling.bin",
+  "schein": "firmware/0.9.13/voxling.bin.schein",
   "datum": "2026-12-08",
   "aenderungen": [
+   {
+    "version": "0.9.13",
+    "de": [
+     "Kleine Verbesserungen im Hintergrund. Für dich und deinen Voxling bleibt alles, wie es ist."
+    ],
+    "en": [
+     "Small improvements behind the scenes. Everything stays the same for you and your Voxling."
+    ]
+   },
+   {
+    "version": "0.9.12",
+    "de": [
+     "Am Voxling selbst ändert sich nichts. Die App zeigt jetzt, wo es einen Voxling zu kaufen gibt."
+    ],
+    "en": [
+     "Nothing changes on the Voxling itself. The app now shows where to buy a Voxling."
+    ]
+   },
+   {
+    "version": "0.9.11",
+    "de": [
+     "Am Computer nennt der Voxling jetzt die Seite zum Aufspielen: voxling.v-studios.de/firmware."
+    ],
+    "en": [
+     "On a computer, the Voxling now names the install page: voxling.v-studios.de/firmware."
+    ]
+   },
    {
     "version": "0.9.10",
     "de": [
@@ -55,37 +82,6 @@
      "When your pet hatches or grows, you now see the change first and then its new look.",
      "Your pet only grows while you are with it, so you don't miss the moment.",
      "After pairing, the Voxling goes back to your pet on its own."
-    ]
-   },
-   {
-    "version": "0.9.5",
-    "de": [
-     "Dein Pet sagt nicht mehr ohne Grund „Mir ist warm“.",
-     "Verliebte Augen sind jetzt richtige Herzen."
-    ],
-    "en": [
-     "Your pet no longer says it is too warm for no reason.",
-     "Eyes in love are proper hearts now."
-    ]
-   },
-   {
-    "version": "0.9.4",
-    "de": [
-     "Die Akkuanzeige springt nicht mehr vereinzelt auf einen falschen Stand.",
-     "Bei leerem Akku zeigt der Voxling den Hinweis, bevor er sich ausschaltet."
-    ],
-    "en": [
-     "The battery level no longer jumps to a wrong value now and then.",
-     "When the battery is empty, the Voxling shows the notice before it switches off."
-    ]
-   },
-   {
-    "version": "0.9.3",
-    "de": [
-     "Beim Ausschalten verabschiedet sich der Voxling mit einer Animation."
-    ],
-    "en": [
-     "The Voxling says goodbye with an animation when you switch it off."
     ]
    }
   ]
