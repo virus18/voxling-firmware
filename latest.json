@@ -1,13 +1,22 @@
 {
  "v": 1,
  "kunde": {
-  "version": "0.9.8",
-  "groesse": 1373776,
-  "sha256": "9d68666f3e3cdaefaaefe8bc550e912473b4b9165b604fbf8d7bd42f578a57b2",
-  "bin": "firmware/0.9.8/voxling.bin",
-  "schein": "firmware/0.9.8/voxling.bin.schein",
-  "datum": "2026-12-07",
+  "version": "0.9.9",
+  "groesse": 1375088,
+  "sha256": "b30dd8f986fa019b4056d2914a7c6ecebc48ee816c2ad5930c2bdc5a45d0632d",
+  "bin": "firmware/0.9.9/voxling.bin",
+  "schein": "firmware/0.9.9/voxling.bin.schein",
+  "datum": "2026-12-08",
   "aenderungen": [
+   {
+    "version": "0.9.9",
+    "de": [
+     "Dein erstes Pet heißt jetzt Morgentau. In der App kannst du es wie die anderen Charaktere entfernen und wieder holen."
+    ],
+    "en": [
+     "Your first pet is now called Morning Dew. In the app you can remove it and get it back like the other characters."
+    ]
+   },
    {
     "version": "0.9.8",
     "de": [
@@ -77,23 +86,6 @@
     ],
     "en": [
      "Touch input further improved."
-    ]
-   },
-   {
-    "version": "0.9.1",
-    "de": [
-     "Der Akku hält länger, wenn die App im Hintergrund verbunden bleibt.",
-     "Das Ei bekommt Risse, je näher das Schlüpfen kommt.",
-     "Neues 3D-Ei, und jeder Charakter hat sein eigenes Ei.",
-     "Touch-Bedienung überarbeitet.",
-     "Die Trageart Uhr ist vorerst abgeschaltet."
-    ],
-    "en": [
-     "The battery lasts longer while the app stays connected in the background.",
-     "The egg cracks as hatching gets closer.",
-     "New 3D egg, and every character has its own egg.",
-     "Touch input reworked.",
-     "The watch wearing style is switched off for now."
     ]
    }
   ]
