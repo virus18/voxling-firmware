@@ -1,13 +1,22 @@
 {
  "v": 1,
  "kunde": {
-  "version": "0.9.9",
-  "groesse": 1375088,
-  "sha256": "b30dd8f986fa019b4056d2914a7c6ecebc48ee816c2ad5930c2bdc5a45d0632d",
-  "bin": "firmware/0.9.9/voxling.bin",
-  "schein": "firmware/0.9.9/voxling.bin.schein",
+  "version": "0.9.10",
+  "groesse": 1437632,
+  "sha256": "f5d98f6f260dc0d3db467645ad32de813987ddd50f0e987a4f299b18909e7a16",
+  "bin": "firmware/0.9.10/voxling.bin",
+  "schein": "firmware/0.9.10/voxling.bin.schein",
   "datum": "2026-12-08",
   "aenderungen": [
+   {
+    "version": "0.9.10",
+    "de": [
+     "Ein Voxling, den du selbst zusammenbaust, bringt sein erstes Pet jetzt gleich mit."
+    ],
+    "en": [
+     "A Voxling you build yourself now comes with its first pet right away."
+    ]
+   },
    {
     "version": "0.9.9",
     "de": [
@@ -77,15 +86,6 @@
     ],
     "en": [
      "The Voxling says goodbye with an animation when you switch it off."
-    ]
-   },
-   {
-    "version": "0.9.2",
-    "de": [
-     "Touch-Bedienung weiter verbessert."
-    ],
-    "en": [
-     "Touch input further improved."
     ]
    }
   ]
