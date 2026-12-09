@@ -1,13 +1,24 @@
 {
  "v": 1,
  "kunde": {
-  "version": "0.9.15",
-  "groesse": 1440224,
-  "sha256": "a5303b02dab8ded45c1ec0885ad3c15d229cf4adefa1b9c2b9a8016fd0a1dc58",
-  "bin": "firmware/0.9.15/voxling.bin",
-  "schein": "firmware/0.9.15/voxling.bin.schein",
+  "version": "0.9.16",
+  "groesse": 1444016,
+  "sha256": "167e05202927500a86a9ab7b0a31ae5486ab8083578b92289515c71231b8c3dd",
+  "bin": "firmware/0.9.16/voxling.bin",
+  "schein": "firmware/0.9.16/voxling.bin.schein",
   "datum": "2026-12-09",
   "aenderungen": [
+   {
+    "version": "0.9.16",
+    "de": [
+     "Für Käufe braucht dein Voxling jetzt eine aktuelle Firmware. Die App und der Voxling sagen dir, wenn ein Update nötig ist.",
+     "Die Pizza macht besonders satt und kostet jetzt 5 Voxels im Laden."
+    ],
+    "en": [
+     "Purchases now need up-to-date firmware on your Voxling. The app and your Voxling tell you when an update is needed.",
+     "Pizza is extra filling and now costs 5 Voxels in the shop."
+    ]
+   },
    {
     "version": "0.9.15",
     "de": [
@@ -71,15 +82,6 @@
     ],
     "en": [
      "Your first pet is now called Morning Dew. In the app you can remove it and get it back like the other characters."
-    ]
-   },
-   {
-    "version": "0.9.8",
-    "de": [
-     "Der Akku hält länger: Im Schlaf lässt dein Voxling Bluetooth jetzt aus. Zum Verbinden einfach hochnehmen."
-    ],
-    "en": [
-     "The battery lasts longer: your Voxling now keeps Bluetooth off while it sleeps. Just pick it up to connect."
     ]
    }
   ]
