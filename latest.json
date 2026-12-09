@@ -1,13 +1,22 @@
 {
  "v": 1,
  "kunde": {
-  "version": "0.9.16",
-  "groesse": 1444016,
-  "sha256": "167e05202927500a86a9ab7b0a31ae5486ab8083578b92289515c71231b8c3dd",
-  "bin": "firmware/0.9.16/voxling.bin",
-  "schein": "firmware/0.9.16/voxling.bin.schein",
+  "version": "0.9.17",
+  "groesse": 1444224,
+  "sha256": "a35fe4a96e380c4e991a298b813c9e271d1a4c183e473f0b38ef5be942845542",
+  "bin": "firmware/0.9.17/voxling.bin",
+  "schein": "firmware/0.9.17/voxling.bin.schein",
   "datum": "2026-12-09",
   "aenderungen": [
+   {
+    "version": "0.9.17",
+    "de": [
+     "Im Schlaf bekommt dein Voxling viel langsamer Hunger und Durst, und seine Laune hält länger. Gut versorgt wird er über Nacht nicht mehr krank."
+    ],
+    "en": [
+     "While your Voxling sleeps, it gets hungry and thirsty much more slowly, and its mood lasts longer. Well cared for, it no longer gets sick overnight."
+    ]
+   },
    {
     "version": "0.9.16",
     "de": [
@@ -73,15 +82,6 @@
     ],
     "en": [
      "A Voxling you build yourself now comes with its first pet right away."
-    ]
-   },
-   {
-    "version": "0.9.9",
-    "de": [
-     "Dein erstes Pet heißt jetzt Morgentau. In der App kannst du es wie die anderen Charaktere entfernen und wieder holen."
-    ],
-    "en": [
-     "Your first pet is now called Morning Dew. In the app you can remove it and get it back like the other characters."
     ]
    }
   ]
