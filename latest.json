@@ -1,13 +1,26 @@
 {
  "v": 1,
  "kunde": {
-  "version": "0.9.17",
-  "groesse": 1444224,
-  "sha256": "a35fe4a96e380c4e991a298b813c9e271d1a4c183e473f0b38ef5be942845542",
-  "bin": "firmware/0.9.17/voxling.bin",
-  "schein": "firmware/0.9.17/voxling.bin.schein",
-  "datum": "2026-12-09",
+  "version": "0.9.18",
+  "groesse": 1449584,
+  "sha256": "6bfa12be443a4d5ad1071d5573a56fd337e0b0fa76ebe1fc48a043dab2b2ad6a",
+  "bin": "firmware/0.9.18/voxling.bin",
+  "schein": "firmware/0.9.18/voxling.bin.schein",
+  "datum": "2026-12-10",
   "aenderungen": [
+   {
+    "version": "0.9.18",
+    "de": [
+     "Im Status siehst du jetzt die Stufe deines Voxlings, wie lange es bis zur nächsten dauert und wie viele Schritte noch bis zum nächsten Voxel fehlen.",
+     "Dein Voxling wächst gemächlicher: Erwachsen wird er nach etwa einem Monat. Welche Form er wird, entscheidet, was du an den meisten Tagen mit ihm machst. Im Status steht, was gerade vorn liegt.",
+     "Der Ball ist jetzt gratis, damit auch ein Baby schon spielen kann."
+    ],
+    "en": [
+     "The status now shows your Voxling's stage, how long until the next one and how many steps are left until the next Voxel.",
+     "Your Voxling grows at a calmer pace: it becomes an adult after about a month. Which form it takes depends on what you do with it on most days. The status shows what is in the lead.",
+     "The ball is now free, so even a baby can play."
+    ]
+   },
    {
     "version": "0.9.17",
     "de": [
@@ -73,15 +86,6 @@
     ],
     "en": [
      "On a computer, the Voxling now names the install page: voxling.v-studios.de/firmware."
-    ]
-   },
-   {
-    "version": "0.9.10",
-    "de": [
-     "Ein Voxling, den du selbst zusammenbaust, bringt sein erstes Pet jetzt gleich mit."
-    ],
-    "en": [
-     "A Voxling you build yourself now comes with its first pet right away."
     ]
    }
   ]
