@@ -1,13 +1,33 @@
 {
  "v": 1,
  "kunde": {
-  "version": "0.9.13",
-  "groesse": 1437632,
-  "sha256": "f7e1f5ca80d8a8152274d71ced7246447985b4f8d23ecd435bca5d488e7d2b96",
-  "bin": "firmware/0.9.13/voxling.bin",
-  "schein": "firmware/0.9.13/voxling.bin.schein",
-  "datum": "2026-12-08",
+  "version": "0.9.15",
+  "groesse": 1440224,
+  "sha256": "a5303b02dab8ded45c1ec0885ad3c15d229cf4adefa1b9c2b9a8016fd0a1dc58",
+  "bin": "firmware/0.9.15/voxling.bin",
+  "schein": "firmware/0.9.15/voxling.bin.schein",
+  "datum": "2026-12-09",
   "aenderungen": [
+   {
+    "version": "0.9.15",
+    "de": [
+     "Spiele in der Spielhalle kosten jetzt 50, 100 oder 150 Voxels. Was du schon freigeschaltet hast, bleibt dir.",
+     "Tränen und Schweißtropfen sind jetzt auch auf hellem Fell gut zu sehen."
+    ],
+    "en": [
+     "Games in the arcade now cost 50, 100 or 150 Voxels. Everything you have already unlocked stays yours.",
+     "Tears and sweat drops now show up clearly on light fur too."
+    ]
+   },
+   {
+    "version": "0.9.14",
+    "de": [
+     "Am Voxling selbst ändert sich nichts. Im Demo-Modus der App kann man jetzt nichts mehr kaufen."
+    ],
+    "en": [
+     "Nothing changes on the Voxling itself. In the demo mode of the app, nothing can be bought anymore."
+    ]
+   },
    {
     "version": "0.9.13",
     "de": [
@@ -60,28 +80,6 @@
     ],
     "en": [
      "The battery lasts longer: your Voxling now keeps Bluetooth off while it sleeps. Just pick it up to connect."
-    ]
-   },
-   {
-    "version": "0.9.7",
-    "de": [
-     "Ein neuer Voxling spricht ab Werk Deutsch. Hast du Englisch gewählt, bleibt es dabei."
-    ],
-    "en": [
-     "A new Voxling now starts in German. If you chose English, it stays English."
-    ]
-   },
-   {
-    "version": "0.9.6",
-    "de": [
-     "Wenn dein Pet schlüpft oder wächst, siehst du jetzt zuerst die Verwandlung und dann die neue Gestalt.",
-     "Dein Pet wächst erst, wenn du gerade bei ihm bist, damit du den Moment nicht verpasst.",
-     "Nach dem Koppeln geht der Voxling von selbst zurück zu deinem Pet."
-    ],
-    "en": [
-     "When your pet hatches or grows, you now see the change first and then its new look.",
-     "Your pet only grows while you are with it, so you don't miss the moment.",
-     "After pairing, the Voxling goes back to your pet on its own."
     ]
    }
   ]
