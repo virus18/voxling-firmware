@@ -1,13 +1,26 @@
 {
  "v": 1,
  "kunde": {
-  "version": "0.9.18",
-  "groesse": 1449584,
-  "sha256": "6bfa12be443a4d5ad1071d5573a56fd337e0b0fa76ebe1fc48a043dab2b2ad6a",
-  "bin": "firmware/0.9.18/voxling.bin",
-  "schein": "firmware/0.9.18/voxling.bin.schein",
-  "datum": "2026-12-10",
+  "version": "0.9.19",
+  "groesse": 1632656,
+  "sha256": "1d046931adabccf171a7b6409d28b6bdb2d98d5c710486e924e3d744da8a4390",
+  "bin": "firmware/0.9.19/voxling.bin",
+  "schein": "firmware/0.9.19/voxling.bin.schein",
+  "datum": "2026-12-20",
   "aenderungen": [
+   {
+    "version": "0.9.19",
+    "de": [
+     "Das Zuhause deines Voxlings folgt jetzt der Uhrzeit: Die Sonne wandert über den Himmel, abends leuchtet das Fenster, nachts kommen Mond, Sterne und Glühwürmchen. In 3D und im Pixelstil.",
+     "Neue Themen für das Zuhause: Wiese, Strand und Weltraum gibt es in der App für je 500 Voxels. Das Zuhause bleibt gratis, gekaufte Themen behältst du.",
+     "Beim Aufwecken ist das Bild sofort da."
+    ],
+    "en": [
+     "Your Voxling's home now follows the time of day: the sun moves across the sky, the window glows in the evening, and at night the moon, stars and fireflies come out. In 3D and in pixel style.",
+     "New themes for the home: Meadow, Beach and Space are available in the app for 500 Voxels each. Home stays free, and themes you already own are yours to keep.",
+     "When you wake your Voxling, the picture is there right away."
+    ]
+   },
    {
     "version": "0.9.18",
     "de": [
@@ -77,15 +90,6 @@
     ],
     "en": [
      "Nothing changes on the Voxling itself. The app now shows where to buy a Voxling."
-    ]
-   },
-   {
-    "version": "0.9.11",
-    "de": [
-     "Am Computer nennt der Voxling jetzt die Seite zum Aufspielen: voxling.v-studios.de/firmware."
-    ],
-    "en": [
-     "On a computer, the Voxling now names the install page: voxling.v-studios.de/firmware."
     ]
    }
   ]
