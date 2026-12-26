@@ -1,13 +1,32 @@
 {
  "v": 1,
  "kunde": {
-  "version": "0.9.19",
-  "groesse": 1632656,
-  "sha256": "1d046931adabccf171a7b6409d28b6bdb2d98d5c710486e924e3d744da8a4390",
-  "bin": "firmware/0.9.19/voxling.bin",
-  "schein": "firmware/0.9.19/voxling.bin.schein",
-  "datum": "2026-12-20",
+  "version": "0.9.20",
+  "groesse": 1690160,
+  "sha256": "275826a777252bdab148922fd6452af64859ca11b70d31e640b4d3f7543e24d8",
+  "bin": "firmware/0.9.20/voxling.bin",
+  "schein": "firmware/0.9.20/voxling.bin.schein",
+  "datum": "2026-12-26",
   "aenderungen": [
+   {
+    "version": "0.9.20",
+    "de": [
+     "Aus dem Stall wird ein Haus: Mit der neuen App baust du Zimmer an, stellst Möbel auf und siehst deinen Voxlingen beim Wohnen zu. Die ersten Möbel sind schon da, mehr gibt es für Voxels.",
+     "Zusammen spielen: Zwei bis vier Voxlinge nebeneinander finden sich von selbst. Neun neue Spiele, drei davon gratis.",
+     "Die Spielhalle ist jetzt nach Arten sortiert, und deine Lieblingsspiele bekommen ein eigenes Regal.",
+     "Neu im Laden: Blitzbrause für 50 Voxels, wenn dein Voxling müde ist. Wer sein Schrittziel schafft, bekommt einmal am Tag volle Energie geschenkt.",
+     "Nach vielen Spielen am Stück gibt es nur noch 1 Voxel je Spiel, nach einer Pause wieder mehr. Schritte und Tagesziel zählen wie immer.",
+     "Für neue Einkäufe braucht dein Voxling diese Firmware."
+    ],
+    "en": [
+     "The stable is now a house: with the new app, add rooms, place furniture and watch your Voxlings make themselves at home. The first pieces are already there, more are available for Voxels.",
+     "Play together: two to four Voxlings next to each other find each other on their own. Nine new games, three of them free.",
+     "The Arcade is now sorted by type, and your favorite games get a shelf of their own.",
+     "New in the shop: Zap Pop for 50 Voxels when your Voxling is tired. Reach your step goal and it gets full energy for free once a day.",
+     "After many games in a row you get only 1 Voxel per game, and more again after a break. Steps and the daily goal count as before.",
+     "New purchases need this firmware on your Voxling."
+    ]
+   },
    {
     "version": "0.9.19",
     "de": [
@@ -81,15 +100,6 @@
     ],
     "en": [
      "Small improvements behind the scenes. Everything stays the same for you and your Voxling."
-    ]
-   },
-   {
-    "version": "0.9.12",
-    "de": [
-     "Am Voxling selbst ändert sich nichts. Die App zeigt jetzt, wo es einen Voxling zu kaufen gibt."
-    ],
-    "en": [
-     "Nothing changes on the Voxling itself. The app now shows where to buy a Voxling."
     ]
    }
   ]
