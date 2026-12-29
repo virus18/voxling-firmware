@@ -1,13 +1,22 @@
 {
  "v": 1,
  "kunde": {
-  "version": "0.9.20",
-  "groesse": 1690160,
-  "sha256": "275826a777252bdab148922fd6452af64859ca11b70d31e640b4d3f7543e24d8",
-  "bin": "firmware/0.9.20/voxling.bin",
-  "schein": "firmware/0.9.20/voxling.bin.schein",
-  "datum": "2026-12-26",
+  "version": "0.9.21",
+  "groesse": 1690400,
+  "sha256": "4889af8187fbeaf854cd47ee2e7997c467a10e626277bc12f91fc20bedb6c992",
+  "bin": "firmware/0.9.21/voxling.bin",
+  "schein": "firmware/0.9.21/voxling.bin.schein",
+  "datum": "2026-12-29",
   "aenderungen": [
+   {
+    "version": "0.9.21",
+    "de": [
+     "Laden aus fast leerem Akku: Dein Voxling merkt jetzt auch im Schlaf, dass er geladen wird, und die Prozentzahl steigt mit. Bisher blieb sie dabei manchmal lange auf 0 %."
+    ],
+    "en": [
+     "Charging from an almost empty battery: your Voxling now notices it is charging even while it sleeps, and the percentage goes up with it. Before, it sometimes stayed at 0 % for a long time."
+    ]
+   },
    {
     "version": "0.9.20",
     "de": [
@@ -91,15 +100,6 @@
     ],
     "en": [
      "Nothing changes on the Voxling itself. In the demo mode of the app, nothing can be bought anymore."
-    ]
-   },
-   {
-    "version": "0.9.13",
-    "de": [
-     "Kleine Verbesserungen im Hintergrund. Für dich und deinen Voxling bleibt alles, wie es ist."
-    ],
-    "en": [
-     "Small improvements behind the scenes. Everything stays the same for you and your Voxling."
     ]
    }
   ]
