@@ -1,13 +1,32 @@
 {
  "v": 1,
  "kunde": {
-  "version": "0.9.21",
-  "groesse": 1690400,
-  "sha256": "4889af8187fbeaf854cd47ee2e7997c467a10e626277bc12f91fc20bedb6c992",
-  "bin": "firmware/0.9.21/voxling.bin",
-  "schein": "firmware/0.9.21/voxling.bin.schein",
-  "datum": "2026-12-29",
+  "version": "0.9.22",
+  "groesse": 1716512,
+  "sha256": "3cdb31556983e445e5abfc4f37c47f1df834d3fbb48d3e6d5de9a2853a015c50",
+  "bin": "firmware/0.9.22/voxling.bin",
+  "schein": "firmware/0.9.22/voxling.bin.schein",
+  "datum": "2027-01-01",
   "aenderungen": [
+   {
+    "version": "0.9.22",
+    "de": [
+     "Ehrlichere Akkuanzeige beim Laden: Beim Anstecken springt die Zahl nicht mehr hoch, sie steigt mit der Ladezeit. 100 % zeigt dein Voxling erst, wenn er wirklich voll ist.",
+     "Dein Voxling lernt seinen Akku mit der Zeit selbst kennen, damit die Prozentzahl genauer wird.",
+     "Der Spielstand ist besser geschützt: Nach einem Speicherfehler kommen deine Voxlinge zurück, statt dass ein neues Ei schlüpft.",
+     "Das Koppeln mit dem Handy ist sicherer.",
+     "Lange Namen passen jetzt ganz auf den Bildschirm.",
+     "Dazu viele kleine Verbesserungen beim Zusammenspielen, im Haus und beim Wiederbeleben."
+    ],
+    "en": [
+     "More honest battery display while charging: the number no longer jumps up when you plug in, it rises with the charging time. Your Voxling shows 100 % only when it is really full.",
+     "Your Voxling gets to know its battery over time, so the percentage becomes more accurate.",
+     "Your save is better protected: after a storage error your Voxlings come back instead of a new egg hatching.",
+     "Pairing with your phone is more secure.",
+     "Long names now fit on the screen.",
+     "Plus many small improvements to playing together, the house and reviving."
+    ]
+   },
    {
     "version": "0.9.21",
     "de": [
@@ -91,15 +110,6 @@
     "en": [
      "Games in the arcade now cost 50, 100 or 150 Voxels. Everything you have already unlocked stays yours.",
      "Tears and sweat drops now show up clearly on light fur too."
-    ]
-   },
-   {
-    "version": "0.9.14",
-    "de": [
-     "Am Voxling selbst ändert sich nichts. Im Demo-Modus der App kann man jetzt nichts mehr kaufen."
-    ],
-    "en": [
-     "Nothing changes on the Voxling itself. In the demo mode of the app, nothing can be bought anymore."
     ]
    }
   ]
